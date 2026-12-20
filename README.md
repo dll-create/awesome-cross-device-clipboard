@@ -4,6 +4,8 @@
 
 [**English**](./README.md) · [**简体中文**](./README.zh-CN.md) · [**Interactive Web Picker →**](https://campaste.app/en/finder/)
 
+![2026 Cross-Device Photo & Clipboard Benchmark](./assets/benchmark-matrix-2026.png)
+
 ---
 
 ## ⚡ 10-Second Decision Matrix ("Which tool should I actually install?")
